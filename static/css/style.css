@@ -1,0 +1,3 @@
+/* FuelSense styles on top of Bootstrap. */
+:root { --fs-red: #e4002b; }
+.navbar-brand { color: var(--fs-red) !important; }
