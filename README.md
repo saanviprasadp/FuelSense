@@ -26,7 +26,7 @@ Department of Statistics and Data Science, CHRIST (Deemed to be University), 202
    ```bash
    flask --app app run --debug
    ```
-7. Open http://127.0.0.1:5000
+
 
 ## Folders
 
